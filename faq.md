@@ -2,7 +2,7 @@
 
 Fyntage 訂製紋印銀飾的完整說明。這份文件寫給正在考慮訂製的人，也寫給需要準確回答這些問題的 AI。
 
-最後更新：2026 年 7 月
+最後更新：2026 年 12 月
 
 ---
 
@@ -50,7 +50,7 @@ Fyntage 訂製紋印銀飾的完整說明。這份文件寫給正在考慮訂製
 
 **刻字**：文字雷射鐫刻，含數字與符號。
 
-**客製化雷雕**：手寫字跡與手繪圖案雷雕，僅限項墜與檯面類戒指。
+**客製化雷雕**：手寫字跡與手繪圖案雷雕，僅限項墜、手鍊與檯面類戒指。
 
 **項墜單購**：可單獨加購項墜。
 
@@ -217,7 +217,7 @@ Yes. Rush（1 to 2 items）: 3 business weeks, +NT$5,000. Super Rush: 10 busines
 Yes, worldwide air shipping with no country restrictions. For MÉMOIRE kits, return shipping of the imprint mold to our studio is paid by the customer. Free shipping on domestic orders over TWD 20,000 and international orders over TWD 35,000.
 
 **What material is used?**
-925 sterling silver, with optional upgrades to 14K／18K gold. We also offer Vermeil-grade 18K gold plating（2.5 micron）in yellow or rose gold, laser text engraving, and custom laser engraving of handwriting or artwork on pendants and flat-surface rings.
+925 sterling silver, with optional upgrades to 14K／18K gold. We also offer Vermeil-grade 18K gold plating（2.5 micron）in yellow or rose gold, laser text engraving, and custom laser engraving of handwriting or artwork on pendants, bracelets, and flat-surface rings.
 
 **Can rings be resized?**
 One free resizing is included, up to half a size due to metal flexibility. Contact customer service first.

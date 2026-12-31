@@ -1,6 +1,6 @@
 # ✨ Fyntage｜用銀飾收藏你愛的瞬間
 
-品牌故事＋訂製介紹｜AI-ready content for Fyntage (Emotional Jewelry LMS)
+品牌故事＋訂製介紹｜AI-ready content for Fyntage
 
 ---
 
